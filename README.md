@@ -6,11 +6,11 @@
 
 <br />
 
-I'm **Abhilasha Singh**, an **MCA (Computer Science)** candidate at **Amity University, Bengaluru** (BCA from **LPCPS, Lucknow**) combining **AI/ML & Computer Vision** (`Python`, `OpenCV`, `scikit-learn`) with **backend systems & full-stack engineering** (`TypeScript`, `Next.js`, `FastAPI`, `PostgreSQL`, `Redis`).
+I'm **Abhilasha Singh**, an **MCA (Computer Science)** candidate (BCA graduate) combining **AI/ML & Computer Vision** (`Python`, `OpenCV`, `scikit-learn`) with **backend systems & full-stack engineering** (`TypeScript`, `Next.js`, `FastAPI`, `PostgreSQL`, `Redis`).
 
-- **GDG On Campus Coordinator** @ Amity University Bengaluru — co-led *The Awakening: AI Agents, Build by You* for **300+ students** with Fetch.ai & ASI:ONE.
+- **GDG On Campus Coordinator** — co-led *The Awakening: AI Agents, Build by You* for **300+ students** with Fetch.ai & ASI:ONE.
 - **Former Web Development Intern** @ Umaga Edutech Pvt. Ltd. — shipped **5+ production client websites** in React.js & JavaScript.
-- **Founder & Head**, Software Developers Club (LPCPS) — organized 3+ coding contests & mentored 20+ students.
+- **Founder & Head**, Software Developers Club — organized 3+ coding contests & mentored 20+ students.
 
 ### Featured Engineering Projects
 
